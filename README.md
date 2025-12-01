@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**Tayne78/Tayne78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Thomas, a Data Science & AI student based in Austria.
 
-Here are some ideas to get you started:
+I build machine learning systems, automation workflows, and data-driven tools — anything that helps me understand complex systems or make them run smarter.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If an idea seems interesting, I prototype it, test it, and push it live.  
+I care about clean engineering, reproducible pipelines, and models that actually deliver value.
+
+My current focus areas are:
+- machine learning & predictive modeling  
+- time-series forecasting and quantitative analytics  
+- NLP with modern transformer-based methods  
+- data engineering workflows and automation  
+
+I've got a couple of projects in progress, but I'm especially proud of the ones focused on forecasting, NLP, and quant-style feature engineering.
+
+Publicly I share selected ML/AI work — privately it's much more, since I'm constantly experimenting, iterating, and improving my math & engineering foundations.
+
+If you're interested in what I'm building, feel free to explore my repos.
+
+---
+
+## Fun Facts
+
+- I switched from engineering to Data/AI because complex systems fascinate me  
+- I love competitive environments (sports, tech, finance — anything with measurable progress)  
+- Gym & running keep me focused  
+- Big passion for quantitative finance and high-performance analytics  
+- I enjoy building things from scratch — tools, automations, and real-world projects  
