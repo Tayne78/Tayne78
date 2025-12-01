@@ -7,14 +7,6 @@ I build machine learning systems, automation workflows, and data-driven tools â€
 If an idea seems interesting, I prototype it, test it, and push it live.  
 I care about clean engineering, reproducible pipelines, and models that actually deliver value.
 
-My current focus areas are:
-- machine learning & predictive modeling  
-- time-series forecasting and quantitative analytics  
-- NLP with modern transformer-based methods  
-- data engineering workflows and automation  
-
-I've got a couple of projects in progress, but I'm especially proud of the ones focused on forecasting, NLP, and quant-style feature engineering.
-
 Publicly I share selected ML/AI work â€” privately it's much more, since I'm constantly experimenting, iterating, and improving my math & engineering foundations.
 
 If you're interested in what I'm building, feel free to explore my repos.
