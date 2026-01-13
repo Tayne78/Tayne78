@@ -1,22 +1,17 @@
 # Hey there! 👋
 
-I'm Thomas, a Data Science & AI student based in Austria.
+I'm Thomas, a **Data Science & AI Student** with a background in **Electronics and Embedded Systems**.
 
-I build machine learning systems, automation workflows, and data-driven tools — anything that helps me understand complex systems or make them run smarter.
+I am driven by the application of **Artificial Intelligence and Machine Learning to solve real-world problems.**
 
-If an idea seems interesting, I prototype it, test it, and push it live.  
-I care about clean engineering, reproducible pipelines, and models that actually deliver value.
+---
 
-Publicly I share selected ML/AI work — privately it's much more, since I'm constantly experimenting, iterating, and improving my math & engineering foundations.
+I build machine learning systems, automation workflows, and data-driven tools. My focus is not just on the model itself, but on creating solutions that bridge the gap between raw data and practical application.
+
+If I spot a real-world challenge that could be solved with AI, it sparks my curiosity to research and build the solution.
+
+Publicly I share selected ML/AI work — privately I am constantly experimenting to improve my math & engineering foundations.
 
 If you're interested in what I'm building, feel free to explore my repos.
 
 ---
-
-## Fun Facts
-
-- I switched from engineering to Data/AI because complex systems fascinate me  
-- I love competitive environments (sports, tech, finance — anything with measurable progress)  
-- Gym & running keep me focused  
-- Big passion for quantitative finance and high-performance analytics  
-- I enjoy building things from scratch — tools, automations, and real-world projects  
